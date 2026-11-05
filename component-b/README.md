@@ -134,3 +134,5 @@ is `"point"` and `stress.level` replaces `level_low`/`level_high`.
 `probabilities` and `continuous_score` are supplementary — **do not re-derive a
 label from either**, as that bypasses the confidence gate. Full field definitions
 in `docs/ARCHITECTURE.md` §6.
+
+Notebooks for the ICAC 2026 paper (Paper 288) are in `notebooks/06_paper_icac2026/`; see the README there for which notebook produces each table and figure.
